@@ -99,7 +99,8 @@ def mostrar_reporte(metricas, descartados, total_validas):
     print(f"Ventas válidas procesadas: {total_validas}")
     print(f"Registros descartados: {descartados}")
     print(f"Ingreso total: {metricas['ingreso_total']:.2f}")
-    print(f"Ticket promedio por venta válida: {metricas['ticket_promedio']:.2f}")
+    print(f"Ticket promedio por venta válida:"
+          f"{metricas['ticket_promedio']:.2f}")
     if metricas["producto_top"] is not None:
         print(
             f"Producto con mayor ingreso: {metricas['producto_top']} "
