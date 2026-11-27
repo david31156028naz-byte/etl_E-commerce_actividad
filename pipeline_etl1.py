@@ -15,7 +15,7 @@ ventas_crudas = [
 
 
 def limpiar_y_validar_ventas(registros_crudos):
-    """Limpia texto, valida calidad y devuelve (ventas_validas, descartados)."""
+    # Limpia texto, valida calidad y devuelve (ventas_validas, descartados).
     ventas_validas = []
     descartados = 0
 
@@ -61,7 +61,7 @@ def limpiar_y_validar_ventas(registros_crudos):
 
 
 def calcular_metricas(ventas_validas):
-    """Calcula ingreso total, ticket promedio y producto con mayor ingreso."""
+    # Calcula ingreso total, ticket promedio y producto con mayor ingreso.
     ingreso_total = 0.0
     ingresos_por_producto = {}
 
@@ -94,7 +94,7 @@ def calcular_metricas(ventas_validas):
 
 
 def mostrar_reporte(metricas, descartados, total_validas):
-    """Imprime en consola el reporte final de ventas."""
+    # Imprime en consola el reporte final de ventas.
     print("=== REPORTE DE VENTAS E-COMMERCE ===")
     print(f"Ventas válidas procesadas: {total_validas}")
     print(f"Registros descartados: {descartados}")
